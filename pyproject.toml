@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OctoPrint-SDPrintDetect"
+version = "0.1.0"
+description = "Makes OctoPrint see a print from the SD card that was already running when it connected"
+readme = "README.md"
+requires-python = ">=3.7,<4"
+license = { text = "AGPL-3.0-or-later" }
+dependencies = []
+
+[project.entry-points."octoprint.plugin"]
+sdprintdetect = "octoprint_sdprintdetect"
+
+[tool.setuptools]
+packages = ["octoprint_sdprintdetect"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+octoprint_sdprintdetect = ["templates/*.jinja2"]
